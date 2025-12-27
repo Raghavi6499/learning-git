@@ -6,9 +6,7 @@ import { useState } from "react";
 
 // Web Development Project Images
 import restaurantManagement from "../../Assets/Projects/restaurant-management.png";
-import iplAuction from "../../Assets/Projects/ipl-auction.png";
-import gloveDefectDetection from "../../Assets/Projects/glove-defect.png";
-
+import campusnavigation from "../../Assets/Projects/campus-navigation.png";
 
 function Projects() {
   const [activeTab, setActiveTab] = useState("web"); // Default to Web Development
@@ -38,31 +36,22 @@ function Projects() {
 
   const webProjects = [
     {
-      imgPath: restaurantManagement,
-      title: "Restaurant Management ",
-      description: "A comprehensive full-stack web application for restaurant operations management. Features include table booking, online ordering, inventory management, billing system, and admin dashboard with real-time analytics.",
+      imgPath:campusnavigation, 
+      title: "Campus-Navigation System",
+      description: "Campus Navigation System - A full-stack web application designed to help students and visitors navigate university campuses efficiently. Features include interactive 3D maps with real‑time location tracking, smart search for buildings and departments, route optimization, and accessibility‑friendly navigation. Built with React.js, Node.js, and Mapbox APIs, the system also integrates live shuttle tracking and class‑schedule reminders.",
       techStack: ["React.js", "Node.js", "MongoDB", "Express.js", "JWT Auth"],
-      ghLink: "https://github.com/sainath1569/Restaurant-Management-System",
-      demoLink: "https://sainath1569.github.io/Restaurant-management-system/",
+      ghLink: "",
+      demoLink: "",
       category: "web"
     },
     {
-      imgPath: iplAuction,
-      title: "IPL Mock Auction System",
-      description: "A real-time mock auction platform simulating IPL player auctions. Includes player bidding, team management, budget tracking, and live auction room with real-time updates using WebSockets.",
-      techStack: ["React.js", "Socket.io", "Node.js", "MongoDB", "Real-time Bidding"],
-      ghLink: "https://github.com/sainath1569/IPL-Auction-System",
-      demoLink: "https://sainath1569.github.io/IPL_FRONTEND/#",
+      imgPath: restaurantManagement,
+      title: "Restaurant Management System",
+      description: "A comprehensive full-stack web application for restaurant operations management. Features include table booking, online ordering, inventory management, billing system, and admin dashboard with real-time analytics.",
+      techStack: ["React.js", "Socket.io", "Node.js", "MongoDB","MongoDB","Express.js"],
+      ghLink: "",
+      demoLink: "",
       category: "web"
-    },    
-    {
-      imgPath: gloveDefectDetection,
-      title: "Hand Glove Defect Detection",
-      description: "Computer vision system for automated quality control in manufacturing. Uses deep learning models to detect defects in hand gloves with high accuracy, reducing manual inspection time by 80%.",
-      techStack: ["Python", "OpenCV", "YOLO", "TensorFlow", "Flask", "Computer Vision"],
-      ghLink: "https://github.com/sainath1569/Hand_glove_project.git",
-      demoLink: "https://glove-defect-detector-latest.onrender.com/",
-      category: "ai"
     }
   ];
 
@@ -73,7 +62,6 @@ function Projects() {
     switch (activeTab) {
       case "web":
         return webProjects;
-  
       default:
         return webProjects;
     }
